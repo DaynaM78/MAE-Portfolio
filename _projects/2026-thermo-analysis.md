@@ -5,7 +5,7 @@ description: R-134a Baseline and Conversion to R-1234yf
 technologies:
   - Thermal Analysis
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/air-conditioning-cycle.jpg
+image: /assets/images/air-conditioning-cycle.png
 imagealt: Conventional vapor-compression refrigetation cycle consisting of a compressor, condenser, expansion valve, and evaporator
 ---
 
