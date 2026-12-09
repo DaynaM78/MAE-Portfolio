@@ -23,7 +23,7 @@ I initially started with a configuration that included a vertical member in the 
 
 ![Photo of old radio]({{ "/assets/images/initial-design.png" | relative_url }})
 
-For the material, I was choosing between structural steel and aluminum since I had to minimize the weight of the structure. In the end, I decided on aluminum because it had a lower density to yield strength ratio compared to steel. I also chose solid circles as the cross-sectional areas of the members in order to fully define the area of the cross-section with a single variable. Since the truss design is not constrained by buckling, all of the calculations are based on the total area of the cross-section instead of geometry.
+For the material, I was choosing between structural steel and aluminum since I had to minimize the weight of the structure. In the end, I decided on aluminum because it had a lower density to yield strength ratio compared to steel (28.5 vs 31.4). I also chose solid circles as the cross-sectional areas of the members in order to fully define the area of the cross-section with a single variable. Since the truss design is not constrained by buckling, all of the calculations are based on the total area of the cross-section instead of geometry.
 
 ![Photo of old radio]({{ "/assets/images/materials.png" | relative_url }})
 
@@ -42,7 +42,7 @@ With the new areas, I calculated the new masses and solved for the forces acting
 
 ![Photo of old radio]({{ "/assets/images/final-chart.png" | relative_url }})
 
-For engineering recommendations, I would implement this configuration since it meets the criteria for the factor of safety and maximum vertical deflection. It also has a mass of 26.059 kg, which was minimized through design alterations. It is important to note that this design was created without buckling into consideration; therefore, another cross-section geometry might be ideal for the members in compression. It also assumes ideal pin connections, which are not achievable in a real setting.
+For engineering recommendations, I would implement this configuration since it meets the criteria for the factor of safety (minimum is 2.012) and maximum vertical deflection (16.164 mm). It also has a mass of 26.059 kg, which was minimized through design alterations. It is important to note that this design was created without buckling into consideration; therefore, another cross-section geometry might be ideal for the members in compression. It also assumes ideal pin connections, which are not achievable in a real setting.
 
 [Download my work for this project]({{ "/assets/ENGRD 2020.pdf" | relative_url }})
 
