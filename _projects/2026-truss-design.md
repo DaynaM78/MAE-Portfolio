@@ -13,7 +13,7 @@ imagealt:
 
 This project consisted of creating a truss configuration for a bridge that satisfied the design criteria below.
 
-![Photo of old radio]({{ "/assets/images/truss.jpg" | relative_url }})
+![Photo of old radio]({{ "/assets/images/criteria.png" | relative_url }})
 
 I designed the following configuration, consisting of an aluminum truss with the displayed dimensions. All members consisted of solid rods.
 
@@ -33,9 +33,11 @@ I proceeded to calculate for the self-weight of the bridge using the density of 
 
 ![Photo of old radio]({{ "/assets/images/final-fbd.png" | relative_url }})
 
-With the new areas, I calculated the new masses and solved for the forces acting on each member by adding to each joint half the weight of the members that connect to it. Using the new forces, I solved for the factor of safety of each member, which all ended up being above the minimum requirement. I also calculate for the new deflection to ensure that it still stayed within the constraint.
+With the new areas, I calculated the new masses and solved for the forces acting on each member by adding to each joint half the weight of the members that connect to it. Using the new forces, I solved for the factor of safety of each member, which all ended up being above the minimum requirement. I also calculate for the new deflection to ensure that it still stayed within the constraint (16.164 mm).
 
 ![Photo of old radio]({{ "/assets/images/final-chart.png" | relative_url }})
+
+For engineering recommendations, I would implement this configuration since it meets the criteria for the factor of safety and maximum vertical deflection. It also has a mass of 26.059 kg, which was minimized through design alterations. It is important to note that this design was created without bending into consideration; therefore, another cross-section geometry might be ideal for the members in compression. It also assumes ideal pin connections, which are impossible to achieve in a real setting.
 
 [Download my work for this project]({{ "/assets/ENGRD 2020.pdf" | relative_url }})
 
