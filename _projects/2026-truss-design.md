@@ -29,6 +29,12 @@ For the material, I was choosing between structural steel and aluminum since I h
 
 Using the required factor of safety, I calculated for the required minimum area od each member and proceeded to use the unit-load method of truss deflection to calculate for the maximum deflection of the truss. Given the configuration, the maximum deflection would be at the midpoint, so I did the calculations based on the unit load placed at joint D. The resulting deflection was 16.287 mm, which is well below the maximum allowable deflection of 25 mm.
 
+Formulas used
+![Photo of old radio]({{ "/assets/images/formulas.png" | relative_url }})
+
+Formulas used
+![Photo of old radio]({{ "/assets/images/bending.png" | relative_url }})
+
 I proceeded to calculate for the self-weight of the bridge using the density of aluminum and dimensions of the design (using areas calculated in the previous step). In this step, I recognized that I failed to take into account the weight of the bridge and how it affects the factor of safety. Since I executed these calculations using the minimum required areas without taking into account the self-weight, the factor of safety goes below the required 2 if the weight is included. To consider the weight, I decided to increase the area of each member by 1.5% since the weight is about an 0.84% increase from the original truss configuration (125.929/15000 N).
 
 ![Photo of old radio]({{ "/assets/images/final-fbd.png" | relative_url }})
